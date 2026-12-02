@@ -3,7 +3,12 @@
 A GPT-style language model written from scratch in C++ (CPU and CUDA): tensor library, tokenizer, data pipeline,
 bf16 training, instruction tuning, and a chat interface.
 
-**[Try the live demo](https://oliverhardi.github.io/small-llm)**
+**5B training tokens · ~48k tokens/s · 23-hour training run · RTX 4070**
+
+**[Try the live WebGPU demo](https://oliverhardi.github.io/small-llm)**
+
+The project covers the full language-model pipeline: tensor operations and automatic differentiation, data processing, pretraining, instruction tuning, checkpointing, and browser-based inference. 
+
 
 ## The model
 
