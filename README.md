@@ -1,9 +1,9 @@
 # small-llm
 
 A GPT-style language model written from scratch in C++ (CPU and CUDA): tensor library, tokenizer, data pipeline,
-bf16 training, instruction tuning, and a chat interface. The trained model also runs entirely in the browser with WebGPU.
+bf16 training, instruction tuning, and a chat interface.
 
-**Live demo:** https://oliverhardi.github.io/small-llm
+**[Try the live demo](https://oliverhardi.github.io/small-llm)**
 
 ## The model
 
